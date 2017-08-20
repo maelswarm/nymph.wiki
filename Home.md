@@ -1,6 +1,6 @@
-The first prerequisite to programming in nymph is knowing C.
+Knowing C is somewhat of a prerequisite to programming in nymph.
 
-Here are some helpful links.
+Here are some helpful links for C.
 
 [http://fresh2refresh.com/c-programming/](http://fresh2refresh.com/c-programming/)
 
