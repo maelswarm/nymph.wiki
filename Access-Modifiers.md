@@ -1,7 +1,7 @@
 There are two Access Modifiers in nymph.
 
-pub and pri.
+"pub" and "pri".
 
-pri is default, thus it's use is optional.
+pri (private) is default, thus its use is optional.
 
-pub makes a function public to other nymph files.
+"pub" makes a function public to other nymph files.
